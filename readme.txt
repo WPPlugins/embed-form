@@ -29,7 +29,7 @@ If you have any questions or concerns regarding your online forms or our Form Bu
 
 **Drag-and-Drop Form Builder — No coding skills required!**
 
-* **Build any form in seconds:** Create an online form from scratch or customize a template without doing any coding. Simply drag and drop elements to make your form look and work exactly how you want. 
+* Build any form in seconds: Create an online form from scratch or customize a template without doing any coding. Simply drag and drop elements to make your form look and work exactly how you want. 
 
 * **Customize for your brand:** Represent your business by adding your company branding, such as logos, fonts, and color palettes, to your forms. 
 10,000+ free form templates: Build custom [registration forms](https://www.jotform.com/form-templates/category/registration), [feedback forms](https://www.jotform.com/form-templates/category/feedback), [application forms](https://www.jotform.com/form-templates/category/application-form), [order forms](https://www.jotform.com/form-templates/category/order-form), [contact forms](https://www.jotform.com/form-templates/category/contact-form), [report forms](https://www.jotform.com/form-templates/category/report), [signup forms](https://www.jotform.com/form-templates/category/signup-form), [donation forms](https://www.jotform.com/form-templates/category/donation), [surveys](https://www.jotform.com/form-templates/category/survey), [services forms](https://www.jotform.com/form-templates/category/services), [resume (CV) job application forms](https://www.jotform.com/form-templates/cv-submission-form), [booking forms](https://www.jotform.com/form-templates/category/booking), [petition forms](https://www.jotform.com/form-templates/category/petition), [and more](https://www.jotform.com/form-templates/); plus, collect responses online.
@@ -53,7 +53,6 @@ If you have any questions or concerns regarding your online forms or our Form Bu
 * **HIPAA compliance:** Safely collect sensitive patient health information using JotForm’s HIPAA-compliant forms. A Business Associate Agreement (BAA) is available upon request.
  
 View the full list of JotForm’s security features [here](https://www.jotform.com/security/).
-
 **Automate Your Workflow with 100+ Integrations**
 
 * **Popular apps:** [PayPal](https://www.jotform.com/paypal/), [Square](https://www.jotform.com/square/), [Google Calendar](https://www.jotform.com/apps/google-calendar), [Google Sheets](https://www.jotform.com/apps/google-sheets), [Zoom](https://www.jotform.com/apps/zoom), [Airtable](https://www.jotform.com/apps/airtable), [Slack](https://www.jotform.com/apps/slack), [Zoho](https://www.jotform.com/apps/zoho-crm), [Asana](https://www.jotform.com/apps/asana), [Trello](https://www.jotform.com/apps/trello), [and more](https://www.jotform.com/apps/)
@@ -119,16 +118,16 @@ View the entire list of JotForm’s form widgets [here](https://www.jotform.com/
 
 No matter what type of website you’re building, JotForm makes it easier than ever to create online WordPress forms that meet your exact needs. With thousands of customizable templates and advanced form features you won’t find anywhere else, JotForm is the best WordPress form builder on the market!
 
-== INSTALLATION INSTRUCTIONS ==
-1. Download the repo tarball/zip file and extract it to your WordPress Plugins folder ({wordpress-folder}/wp-content/plugins).
-2. Enter the WordPress Administrator panel (https://my-wordpress.url/wp-admin).
-3. Activate the plugin in the Plugins section.
-4. Go to the post/page where you want to embed your form.
-5. If you’re using the Gutenberg editor, add a Classic block to your post/page.
-6. Click on JotForm’s Form Picker tool (pencil icon).
-7. Select the form from your JotForm account.
-8. Save/Preview it.
-9. Voila! Your form is embedded on your post/page. :)
+== Instalation Instructions ==
+1. Download repo's tarball/zip and extract it to your Wordpress's Plugins folder ({wordpress-folder}/wp-content/plugins)
+2. Enter your Wordpress Administrator panel (http://my-wordpress.url/wp-admin)
+3. Activate plugin under Plugins section
+4. Go to post/page you want to embed your form
+5. If you are using Gutenberg editor, add a Classic block to your post/page
+6. Click on JotForm's Form Picker tool (pencil icon)
+7. Select your form from your JotForm account
+8. Save/Preview it
+9. Voila! Your form is embedded to your post/page :)
 
 == Frequently Asked Questions ==
 
