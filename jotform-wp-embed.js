@@ -1,9 +1,9 @@
 /*
-    Plugin Name: JotForm Embed Forms
+    Plugin Name: Jotform Embed Forms
     Plugin URI: https://www.jotform.com/labs/
     Description:
-    Version: 1.2.5
-    Author: JotForm.com
+    Version: 1.2.6
+    Author: Jotform.com
     Author URI: https://www.jotform.com
     License: GNU General Public License v3
 */
@@ -12,7 +12,7 @@
     tinymce.create('tinymce.plugins.JotFormWPEmbed', {
         init : function(ed, url) {
             ed.addButton('JotFormWPEmbed', {
-                title : 'JotForm',
+                title : 'Jotform',
                 image : url+'/images/jotform.png',
                 onclick : function(event) {
                     function openWizard() {
@@ -50,8 +50,8 @@
         },
         getInfo : function() {
             return {
-                longname : "JotForm Embed Forms",
-                author : 'JotForm.com',
+                longname : "Jotform Embed Forms",
+                author : 'Jotform.com',
                 authorurl : 'https://www.jotform.com',
                 infourl : 'https://www.jotform.com/labs/',
                 version : "1.2.5"

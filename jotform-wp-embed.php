@@ -1,10 +1,10 @@
 <?php
 /*
-    Plugin Name: JotForm Embed Forms
+    Plugin Name: Jotform Embed Forms
     Plugin URI: http://www.jotform.com/labs/wordpress
     Description:
-    Version: 1.2.5
-    Author: JotForm.com
+    Version: 1.2.6
+    Author: Jotform.com
     Author URI: http://www.jotform.com
     License: GNU General Public License v3
 */
